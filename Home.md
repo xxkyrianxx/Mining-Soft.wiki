@@ -1,5 +1,6 @@
 Welcome to the Auto-Mining-Script wiki!
-
+Im not a programmer, just a blockchain lover, 
+learning some programming.
 I did this script to give my mining automation. Its works simple, atm its compare difficulty 7 days with difficulty 24 hours, if this is lower, the coins can be mined.
 
 · Script Supports Linux - Nvidia (1050, 1060, 1070 and 1080 models)
@@ -18,6 +19,8 @@ I did this script to give my mining automation. Its works simple, atm its compar
 
         Others - Ccminer
 
+        (You can use any Miner, just copy it to corresponding folder, and modify your "start" file to launch it.
+
 · Tested in ubuntu 16.04
 
 Requirements : 
@@ -29,9 +32,21 @@ Install :
         · Extract package
         · ./install
 
-The Scripts are installed at /opt/Mining. Download you Miners, compile if needed and copy files to /opt/Mining/Miners/<ETH>(select the coin). Each coin have a executable file called "start", modify it with your adress.. values.. workers.. etc.
+The Scripts are installed at /opt/Mining. Download you Miners, compile if needed and copy files to /opt/Mining/Miners/<ETH>(select the coin). Each coin have a executable file called "start", modify it with your address.. values.. workers.. etc.
 
-To run the Script just write in console : "Mining" (for english version) or "Minar" (for spanish version)
+To run the Script just write in console : "Mining" (for english version) or "Minar" (for spanish version) and enjoy it.
+
+
+
+Working on :
+      
+        · Log to save starts and endings of each mined coin
+
+        · Adds more coins, thinking about BSD and ZEN
+
+        · Save the coin configuration in automatic mode and use it in later
+
+        · More improvements....
 
 
 
