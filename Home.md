@@ -3,9 +3,13 @@ Welcome to the Auto-Mining-Script wiki!
 I did this script to give my mining automation. Its works simple, atm its compare difficulty 7 days with difficulty 24 hours, if this is lower, the coins can be mined.
 
 · Script Supports Linux - Nvidia (1050, 1060, 1070 and 1080 models)
+
 · Coins Supported : ETH, ETC, XVG, ZEC, BTG, MUSIC
+
 · Mining start can be Manual (you select the coin and just start mining it) or Auto ( you add coins by preference and script test difficulties and select which currency to mine. Script does this check every 8 hours.
+
 · Script have added an Overclock script, Its support up to 12 GPUs, overclock values can be added manually or Auto. Values in Auto have been described at the beginning of the scrip.
+
 · Miners : Ethash - Claymore
            Equihash - Bminer and ZM Miner
            Others - Ccminer
