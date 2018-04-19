@@ -46,7 +46,11 @@ Working on :
 
         · Save the coin configuration in automatic mode and use it in later
 
+        · Learning Python to port it to windows.
+
         · More improvements....
+
+        
 
 
 
