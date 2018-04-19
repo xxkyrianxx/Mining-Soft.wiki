@@ -11,6 +11,7 @@ I did this script to give my mining automation. Its works simple, atm its compar
 · Script have added an Overclock script, Its support up to 12 GPUs, overclock values can be added manually or Auto. Values in Auto have been described at the beginning of the scrip.
 
 · Miners : 
+
         Ethash - Claymore
 
         Equihash - Bminer and ZM Miner
