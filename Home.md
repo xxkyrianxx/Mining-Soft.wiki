@@ -12,8 +12,11 @@ I did this script to give my mining automation. Its works simple, atm its compar
 
 · Miners : 
         Ethash - Claymore
+
         Equihash - Bminer and ZM Miner
+
         Others - Ccminer
+
 · Tested in ubuntu 16.04
 
 Requirements : 
